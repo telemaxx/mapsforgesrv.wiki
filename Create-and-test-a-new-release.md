@@ -1,6 +1,6 @@
 Welcome to the mapsforgesrv wiki!
 
-some notes.
+some notes about building the binaries.
 
 * test and merge the open PRs via web
 * in eclipe "remote" "fetch" than pull
